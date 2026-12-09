@@ -1,0 +1,51 @@
+{
+  "reported": {
+    "North": [
+      "haxrivikgrid",
+      "pell17812",
+      "pellrimirlabs",
+      "quilkeronnetworks",
+      "rasvaquincooling",
+      "vorduvikenergy",
+      "vorkemirfibre",
+      "yarximirsecurity"
+    ],
+    "South": [
+      "calpatisnetworks",
+      "drumodanefibre",
+      "drut74589",
+      "haxtanovasecurity",
+      "ivoketisgrid",
+      "lumxinovacooling",
+      "orunelexlabs",
+      "tavmotisenergy"
+    ],
+    "Media": [
+      "fenv45447",
+      "kestatisnetworks",
+      "quilrivikfibre",
+      "ulmtalexenergy",
+      "wexnelexgrid",
+      "wexvaviklabs",
+      "yarmovikcooling",
+      "zenmomirsecurity"
+    ]
+  },
+  "stalled_since": {
+    "North": {
+      "galdutissystems": "2026-03-06",
+      "ivorizortowers": "2026-02-26",
+      "quiltamircloud": "2026-02-13"
+    },
+    "South": {
+      "sevkenovasystems": "2026-03-06",
+      "pellpalextowers": "2026-02-26",
+      "yarmoquincloud": "2026-02-13"
+    },
+    "Media": {
+      "lumpalexsystems": "2026-03-06",
+      "zenloratowers": "2026-02-26",
+      "yarpaquincloud": "2026-02-13"
+    }
+  }
+}

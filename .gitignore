@@ -1,0 +1,10 @@
+# Never commit work files or secrets
+*.xlsx
+*.xls
+*.docx
+*.pdf
+*.ipynb
+_inputs/
+.env*
+.claude/
+__pycache__/

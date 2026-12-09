@@ -1,0 +1,33 @@
+{
+  "reported": {
+    "North": [
+      "vorkemirfibre",
+      "yarximirsecurity",
+      "brinnelexswitchgear"
+    ],
+    "South": [
+      "drumodanefibre",
+      "haxtanovasecurity",
+      "thomoronswitchgear"
+    ],
+    "Media": [
+      "quilrivikfibre",
+      "zenmomirsecurity",
+      "vorloronswitchgear"
+    ]
+  },
+  "stalled_since": {
+    "North": {
+      "ivorizortowers": "2026-02-26",
+      "quiltamircloud": "2026-02-13"
+    },
+    "South": {
+      "pellpalextowers": "2026-02-26",
+      "yarmoquincloud": "2026-02-13"
+    },
+    "Media": {
+      "zenloratowers": "2026-02-26",
+      "yarpaquincloud": "2026-02-13"
+    }
+  }
+}

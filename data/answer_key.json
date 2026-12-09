@@ -1,0 +1,248 @@
+{
+  "North": {
+    "new_leads": [
+      "Haxrivik Grid",
+      "Rasvaquin Cooling",
+      "Vorduvik Energy",
+      "Quilkeron Networks",
+      "Pellrimir Labs Pty Ltd",
+      "Pell 17812"
+    ],
+    "on_board": [
+      "Haxrivik Grid",
+      "Vorduvik Energy",
+      "Quilkeron Networks"
+    ],
+    "not_on_board": [
+      "Rasvaquin Cooling",
+      "Pellrimir Labs Pty Ltd",
+      "Pell 17812"
+    ],
+    "waiting_reply": [
+      "Rasvaquin Cooling",
+      "Pell 17812"
+    ],
+    "check_matches": [
+      "Vorduvik Energy"
+    ],
+    "possible_spam": [
+      "Pell 17812"
+    ],
+    "date_problem": [
+      "Lumkenova Optics",
+      "Galtalex Cabling"
+    ],
+    "again_not_on_board": [
+      "Vorkemir Fibre"
+    ],
+    "again_contacted": [
+      "Yarximir Security"
+    ],
+    "older_not_contacted": [
+      "Pellketis Pumps"
+    ],
+    "older_contacted": [
+      "Ivokenova Sensors"
+    ],
+    "stalled7": [
+      "Galdutis Systems"
+    ],
+    "stalled14": [
+      "Ivorizor Towers"
+    ],
+    "stalled21": [
+      "Quiltamir Cloud"
+    ],
+    "moved": [
+      "Jundunova Software"
+    ],
+    "new_mid": [
+      "Lumduquin Robotics",
+      "Tavmolex Partners",
+      "Ulmtara Metering Services"
+    ],
+    "dropped": [
+      "Tavduquin Logistics",
+      "Tavmolex Power",
+      "Ulmtara Metering"
+    ],
+    "renamed": [
+      "Wexdutis Digital"
+    ],
+    "undecided": [
+      "Ulmtara Metering Services"
+    ],
+    "cold": [
+      "Fenlora Engineering",
+      "Sevketis Controls",
+      "Calkevik Media House"
+    ],
+    "automatic": [
+      "Calkevik Media House"
+    ]
+  },
+  "South": {
+    "new_leads": [
+      "Ivoketis Grid",
+      "Lumxinova Cooling",
+      "Tavmotis Energy",
+      "Calpatis Networks",
+      "Orunelex Labs Pty Ltd",
+      "Drut 74589"
+    ],
+    "on_board": [
+      "Ivoketis Grid",
+      "Tavmotis Energy",
+      "Calpatis Networks"
+    ],
+    "not_on_board": [
+      "Lumxinova Cooling",
+      "Orunelex Labs Pty Ltd",
+      "Drut 74589"
+    ],
+    "waiting_reply": [
+      "Lumxinova Cooling",
+      "Drut 74589"
+    ],
+    "check_matches": [
+      "Tavmotis Energy"
+    ],
+    "possible_spam": [
+      "Drut 74589"
+    ],
+    "date_problem": [
+      "Fentazor Optics",
+      "Lumnetis Cabling"
+    ],
+    "again_not_on_board": [
+      "Drumodane Fibre"
+    ],
+    "again_contacted": [
+      "Haxtanova Security"
+    ],
+    "older_not_contacted": [
+      "Brindutis Pumps"
+    ],
+    "older_contacted": [
+      "Junxivik Sensors"
+    ],
+    "stalled7": [
+      "Sevkenova Systems"
+    ],
+    "stalled14": [
+      "Pellpalex Towers"
+    ],
+    "stalled21": [
+      "Yarmoquin Cloud"
+    ],
+    "moved": [
+      "Caltara Software"
+    ],
+    "new_mid": [
+      "Galpadane Robotics",
+      "Oruvanova Partners",
+      "Tavrilex Metering Services"
+    ],
+    "dropped": [
+      "Fenpavik Logistics",
+      "Oruvanova Power",
+      "Tavrilex Metering"
+    ],
+    "renamed": [
+      "Quilnenova Digital"
+    ],
+    "undecided": [
+      "Tavrilex Metering Services"
+    ],
+    "cold": [
+      "Pellvatis Engineering",
+      "Drutamir Controls",
+      "Kesmodane Media House"
+    ],
+    "automatic": [
+      "Kesmodane Media House"
+    ]
+  },
+  "Media": {
+    "new_leads": [
+      "Wexnelex Grid",
+      "Yarmovik Cooling",
+      "Ulmtalex Energy",
+      "Kestatis Networks",
+      "Wexvavik Labs Pty Ltd",
+      "Fenv 45447"
+    ],
+    "on_board": [
+      "Wexnelex Grid",
+      "Ulmtalex Energy",
+      "Kestatis Networks"
+    ],
+    "not_on_board": [
+      "Yarmovik Cooling",
+      "Wexvavik Labs Pty Ltd",
+      "Fenv 45447"
+    ],
+    "waiting_reply": [
+      "Yarmovik Cooling",
+      "Fenv 45447"
+    ],
+    "check_matches": [
+      "Ulmtalex Energy"
+    ],
+    "possible_spam": [
+      "Fenv 45447"
+    ],
+    "date_problem": [
+      "Tavpaquin Optics",
+      "Wexneron Cabling"
+    ],
+    "again_not_on_board": [
+      "Quilrivik Fibre"
+    ],
+    "again_contacted": [
+      "Zenmomir Security"
+    ],
+    "older_not_contacted": [
+      "Fenkelex Pumps"
+    ],
+    "older_contacted": [
+      "Wextaron Sensors"
+    ],
+    "stalled7": [
+      "Lumpalex Systems"
+    ],
+    "stalled14": [
+      "Zenlora Towers"
+    ],
+    "stalled21": [
+      "Yarpaquin Cloud"
+    ],
+    "moved": [
+      "Druxiron Software"
+    ],
+    "new_mid": [
+      "Pellduquin Robotics",
+      "Tavvaron Partners",
+      "Brinvaron Metering Services"
+    ],
+    "dropped": [
+      "Wextadane Logistics",
+      "Tavvaron Power",
+      "Brinvaron Metering"
+    ],
+    "renamed": [
+      "Calrivik Digital"
+    ],
+    "undecided": [
+      "Brinvaron Metering Services"
+    ],
+    "cold": [
+      "Sevtamir Engineering",
+      "Brinlonova Controls",
+      "Junvamir Media House"
+    ],
+    "automatic": [
+      "Junvamir Media House"
+    ]
+  }
+}
